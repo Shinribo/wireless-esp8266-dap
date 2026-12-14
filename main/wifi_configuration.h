@@ -18,6 +18,7 @@ static struct {
     const char *password;
 } wifi_list[] __attribute__((unused)) = {
     {.ssid = "Pixel 11 von Julius", .password = "z23dg44t4m4apyr"},
+    {.ssid = "Pixel 11 von Katharina", .password = "z23dg44t4m4apyr"},
     {.ssid = "OTA", .password = "12345678"},
     {.ssid = "DAP", .password = "12345678"},
     // Add your WAP like this:
